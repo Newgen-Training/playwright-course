@@ -10,7 +10,7 @@ test.describe('Home', () => {
    })
 
    
-test('Open Home Page', async ({ page }) => {
+test('Open Home Page', async () => {
     //homePage = new HomePage(page);
 
     //await page.goto("https://practice.sdetunicorns.com/");
@@ -24,7 +24,7 @@ test('Open Home Page', async ({ page }) => {
 
 })
 
-test('Verify home link is enabled using text and css selector', async ({ page }) => {
+test('Verify home link is enabled using text and css selector', async () => {
     //homePage = new HomePage(page);
    //await page.goto("https://practice.sdetunicorns.com/");
     //await homePage.navigate();
@@ -37,7 +37,7 @@ test('Verify home link is enabled using text and css selector', async ({ page })
     
 })
 
-test('Verify Search icon is visible using xpath', async ({ page }) => {
+test('Verify Search icon is visible using xpath', async () => {
    //homePage = new HomePage(page);
     //await page.goto("https://practice.sdetunicorns.com/");
     //await homePage.navigate();
