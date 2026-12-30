@@ -26,9 +26,9 @@ jobs:
       - name: Build Allure Report
         if: ${{ !cancelled() }}
         run: npx allure generate allure-results --clean
-      - name: upload Allure Report
+      - name: Upload Allure Report for Pages
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-pages-artifact@v3
         with:
           path: allure-report
       - name: Publish Allure Report
