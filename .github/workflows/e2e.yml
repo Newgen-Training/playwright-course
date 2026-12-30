@@ -28,11 +28,11 @@ jobs:
         run: npx allure generate allure-results --clean
       - name: upload Allure Report
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           path: allure-report
       - name: Publish Allure Report
         if: ${{ !cancelled() }}
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
  
